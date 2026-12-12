@@ -63,7 +63,7 @@ firebase deploy --only hosting
 - بيانات منظمة JSON-LD (منظمة + قائمة المنتجات الأربعة بأوزانها) من غير أسعار أو تقييمات.
 - `robots.txt` و`sitemap.xml` في مجلد `public/`.
 
-الرابط الأساسي المستخدم حاليًا هو `https://friends.web.app/`، ويظهر في: رأس `public/index.html` (canonical وOpen Graph وTwitter وJSON-LD)، و`public/robots.txt`، و`public/sitemap.xml`. لو تغيّر اسم موقع Firebase، عدّل الرابط في هذه الأماكن الثلاثة فقط.
+الرابط الأساسي المستخدم حاليًا هو `https://fgdates.web.app/`، ويظهر في: رأس `public/index.html` (canonical وOpen Graph وTwitter وJSON-LD)، و`public/robots.txt`، و`public/sitemap.xml`. لو تغيّر اسم موقع Firebase، عدّل الرابط في هذه الأماكن الثلاثة فقط.
 
 ## زر «اطلب دلوقتي» العائم (تجريبي)
 
