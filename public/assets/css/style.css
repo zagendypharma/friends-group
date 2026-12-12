@@ -93,3 +93,6 @@ a{color:var(--green)}
   .products{grid-template-columns:1fr 1fr}
   .footer{padding-bottom:34px}
 }
+
+.hero-logo{width:150px;height:150px;border-radius:50%;border:3px solid var(--gold);display:block;margin:0 auto 14px}
+@media(min-width:860px){.hero-logo{margin-inline:0}}
