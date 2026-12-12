@@ -1,0 +1,1 @@
+{"hosting":{"cleanUrls":true,"headers":[{"headers":[{"key":"Cache-Control","value":"public, max-age=604800"}],"source":"**/*.@(jpg|webp|png)"},{"headers":[{"key":"Cache-Control","value":"public, max-age=3600"}],"source":"**/*.@(html|css|js)"}],"ignore":["firebase.json","**/.*"],"public":"public"}}
